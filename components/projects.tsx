@@ -1,6 +1,6 @@
 'use client'
 
-import { Recycle, Flame, Brain, Briefcase, ExternalLink } from 'lucide-react'
+import { Recycle, Flame, Brain, Briefcase, UtensilsCrossed, ExternalLink } from 'lucide-react'
 import { Reveal, SectionHeading } from '@/components/reveal'
 
 const projects = [
@@ -31,6 +31,13 @@ const projects = [
     tech: ['React', 'Node.js', 'Express', 'REST API', 'Vercel', 'Render'],
     desc: 'Built a full-stack application to manage job applications and offers in one place. Users can add or delete applications and update their status across Applied, Interview, Offer, and Rejected. The React frontend connects to Node.js and Express REST APIs, with the frontend deployed on Vercel and the backend on Render.',
     link: 'https://joboffertrack.vercel.app',
+  },
+  {
+    icon: UtensilsCrossed,
+    title: 'Tomato Live',
+    tech: ['React', 'TypeScript', 'Java Spring Boot', 'PostgreSQL', 'Redis'],
+    desc: 'Built a full-stack, real-time food ordering and delivery platform connecting customers, restaurants, and delivery riders. Features automatic rider assignment, live order tracking, secure authentication, and restaurant management.',
+    link: 'https://tomato-live-ebwe.onrender.com',
   },
 ]
 
